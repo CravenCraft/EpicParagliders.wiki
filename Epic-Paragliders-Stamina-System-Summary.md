@@ -1,3 +1,6 @@
+# Why Create This Mod?
+First, I would like to say that I created this mod to make Minecraft combat & survival **_harder_**. I saw what **Epic Fight** with combat and immediately fell in love with it, and I understand they have their system set up for a very specific playstyle, but I wanted to dive just a _little_ bit deeper into the **Dark Souls** RPG feel. I want player's to think about how their actions in combat will have consequences, to strategize around that, and to approach combat in a more methodical manner. That is my target audience.
+
 Stamina is now consumed by a multiple of **_very_** configurable actions. I'll go into detail about what all consumes stamina and how that can be borderline modified to your heart's content, but first I'll cover how the base mods drain stamina.
 
 # [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders)

@@ -7,3 +7,8 @@ Fresh out of the box the mod only drains stamina when the player is paragliding,
 
 # [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)
 The Epic Fight mod introduces a massive overhaul to Minecraft's combat system. It's very extensive, so I'll only cover its stamina system here. Epic Fight also introduces its own stamina system. This system drains stamina when a player uses certain skills like blocking, dodging, or certain special attacks.
+
+# How Does This Mod Tie Them Together?
+To be brief, this mod takes the stamina system from the **Paragliders** mod and integrates it with the **Epic Fight** mod skills and attacks. Of course there is a __lot__ more going on under the hood, but that is the basic idea of what's going on.
+
+So, now whenever a player attacks, dodges, performs certain skills, or runs (if enabled) their stamina will drain. When the player's stamina reaches 0, they will have **slowness** from the **Paragliders** mod applied to them on top of **mining fatigue** and **weakness** applied from this mod (configurable). This will slow the player down, and make their attacks both weak and slow. I feel like this is a pretty good way to convey exhaustion to the player, but if you don't like it then this is all editable in the server config.

@@ -4,7 +4,8 @@ However, I have mod this mod _**highly**_ configurable. So, if a skill or weapon
 
 # The Three Main Stamina Systems
 
-## Default (Easiest - No stamina drain when running or swimming) 
+## Default
+### (Easiest - No stamina drain when running or swimming) 
 This is the default out of the box system for this mod. If you install this mod (along with Epic Fight and Paragliders), and just play Minecraft without modifying any of the configs, then you will be playing this way.
 
 * Running & Swimming Consumes Stamina: **No**
